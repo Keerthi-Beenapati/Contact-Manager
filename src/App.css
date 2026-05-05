@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+.app {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(120deg, #1e3c72, #2a5298, #6a11cb);
+  background-size: 300% 300%;
+  animation: gradientMove 8s ease infinite;
+  color: white;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% }
+  50% { background-position: 100% }
+  100% { background-position: 0% }
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  width: 200px;
+}
+
+.form button {
+  background: #ff7a18;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #ff4b2b;
+}
+
+/* LIST */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.01);
+}
+
+/* IMAGE */
+.card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+/* INFO */
+.info {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.info p {
+  margin: 3px 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ACTIONS */
+.actions button {
+  margin-left: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.edit {
+  background: #00c853;
+  color: white;
+}
+
+.delete {
+  background: #d50000;
+  color: white;
+}
